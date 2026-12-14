@@ -1,0 +1,14 @@
+{
+  "name": "albumflow",
+  "version": "1.0.0",
+  "description": "AlbumFlow - wedding album tracker (Express + PostgreSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  }
+}
